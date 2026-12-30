@@ -1,0 +1,11 @@
+logs/
+backup/
+*.log*
+*.pid
+*.ready
+*.bak
+*.dmp
+*.local.ini
+*.secret
+*.tmp
+~$*
